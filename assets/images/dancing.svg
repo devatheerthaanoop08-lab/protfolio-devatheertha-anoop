@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="stageGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#D9D9D9" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#737373" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#080808" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="silverRibbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#A3A3A3" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#292929" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="floorFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D9D9D9" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#080808" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#080808" />
+  <rect width="800" height="600" fill="url(#stageGlow)" />
+
+  <!-- Subtle architectural stage rings -->
+  <ellipse cx="400" cy="485" rx="260" ry="38" stroke="#292929" stroke-width="1" />
+  <ellipse cx="400" cy="485" rx="185" ry="26" stroke="#D9D9D9" stroke-opacity="0.22" stroke-width="1" />
+  <ellipse cx="400" cy="485" rx="110" ry="15" fill="url(#floorFade)" />
+
+  <!-- Kinetic motion arcs -->
+  <path d="M120 430 C 230 220, 360 140, 480 185 C 580 222, 640 310, 690 220" stroke="url(#silverRibbon)" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M90 360 C 210 175, 390 120, 520 220 C 610 290, 665 385, 725 320" stroke="#D9D9D9" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 6" />
+  <path d="M155 470 C 275 330, 390 250, 505 275 C 600 296, 650 390, 710 430" stroke="#A3A3A3" stroke-opacity="0.22" stroke-width="1.2" />
+
+  <!-- Stylized expressive dancer silhouette & silver rim highlight -->
+  <g transform="translate(400 295)">
+    <!-- Rim glow -->
+    <circle cx="-6" cy="-126" r="19" fill="#171717" stroke="#E5E5E5" stroke-width="1.5" />
+    <!-- Sweeping arms -->
+    <path d="M-8 -95 C -58 -125, -108 -148, -142 -118 C -106 -130, -56 -104, -12 -78 Z" fill="#E5E5E5" fill-opacity="0.9" />
+    <path d="M10 -92 C 58 -128, 108 -140, 148 -175 C 110 -122, 58 -106, 12 -74 Z" fill="#D9D9D9" fill-opacity="0.78" />
+    <!-- Torso & flowing dress -->
+    <path d="M-14 -94 C -10 -45, -18 -8, -42 38 C -75 95, -96 142, -88 182 C -46 164, -14 148, 8 118 C 28 148, 56 172, 92 186 C 72 132, 42 74, 18 20 C 10 -18, 14 -56, 12 -92 Z" fill="#141414" stroke="#D9D9D9" stroke-opacity="0.75" stroke-width="1.4" />
+    <!-- Inner fabric highlights -->
+    <path d="M-4 -40 C -18 22, -46 92, -62 152" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.1" />
+    <path d="M6 -35 C 16 32, 34 94, 58 156" stroke="#A3A3A3" stroke-opacity="0.45" stroke-width="1" />
+  </g>
+
+  <!-- Minimal editorial corner markers -->
+  <path d="M36 52 V36 H52 M748 36 H764 V52 M36 548 V564 H52 M748 564 H764 V548" stroke="#3F3F3F" stroke-width="1.2" />
+</svg>

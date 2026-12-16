@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Devatheertha Anoop — First-year Computer Science Engineering student, aspiring developer, and creative thinker from Kottayam, Kerala, India." />
+  <title>Devatheertha Anoop — Aspiring Developer &amp; Creative Thinker</title>
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#hero" class="nav__logo" aria-label="Devatheertha Anoop Home">
+        <span class="nav__logo-mark">DA</span>
+        <span class="nav__logo-text">DEVATHEERTHA</span>
+      </a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#beyond" class="nav__link">Beyond</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#goals" class="nav__link">Goals</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+      <div class="container hero__container">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow">HELLO, I'M</p>
+          <h1 class="hero__title">DEVATHEERTHA<br />ANOOP</h1>
+          <p class="hero__subtitle">Student <span class="divider">|</span> Aspiring Developer <span class="divider">|</span> Creative Thinker</p>
+
+          <div class="hero__animated-wrap" aria-live="polite">
+            <span class="hero__animated-prefix" aria-hidden="true">&gt;_</span>
+            <span class="hero__animated-text" id="animatedText">Exploring the world of technology.</span>
+            <span class="hero__cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero__intro">
+            I'm a Computer Science Engineering student passionate about technology, web development, and UI/UX design. I love exploring creative ideas, learning new skills, and building meaningful digital experiences.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore My Work</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary">
+              <span>Let's Connect</span>
+            </a>
+          </div>
+
+          <div class="hero__location">
+            <svg class="hero__location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M12 21s-7-5.686-7-11a7 7 0 1 1 14 0c0 5.314-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <span>Kottayam, Kerala, India.</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="profile-frame">
+            <div class="profile-frame__glow" aria-hidden="true"></div>
+            <div class="profile-frame__border">
+              <!-- Replace assets/images/profile.png with your own photograph anytime -->
+              <img
+                src="assets/images/profile.jpg"
+                alt="Devatheertha Anoop — Profile Portrait"
+                class="profile-frame__img"
+              />
+              <div class="profile-frame__overlay" aria-hidden="true"></div>
+            </div>
+
+            <div class="floating-badge floating-badge--top">
+              <span class="floating-badge__dot" aria-hidden="true"></span>
+              <span>CSE STUDENT</span>
+            </div>
+
+            <div class="floating-badge floating-badge--bottom">
+              <svg class="floating-badge__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M12 3l2.1 5.9L20 11l-5.9 2.1L12 19l-2.1-5.9L4 11l5.9-2.1L12 3z" stroke-linejoin="round" />
+              </svg>
+              <span>CREATIVE MIND</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <span class="scroll-indicator__text">SCROLL</span>
+        <span class="scroll-indicator__track" aria-hidden="true">
+          <span class="scroll-indicator__thumb"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">GET TO KNOW ME</p>
+          <h2 class="section__title">A Little About Me.</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__story reveal">
+            <p class="about__lead">
+              Hey! I'm Devatheertha Anoop, a first-year B.Tech Computer Science and Engineering student at Amal Jyothi College of Engineering.
+            </p>
+            <p>
+              I'm passionate about exploring technology, web development, and UI/UX design. I enjoy learning new things, experimenting with ideas, and discovering how technology can create meaningful experiences.
+            </p>
+            <p>
+              Beyond technology, I love dancing and drawing. These creative interests help me express myself and bring imagination into everything I do.
+            </p>
+            <p>
+              I'm currently building my skills, exploring new technologies, and working towards becoming a creative and skilled developer.
+            </p>
+          </div>
+
+          <div class="about__pillars">
+            <article class="pillar-card reveal">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="pillar-card__body">
+                <span class="pillar-card__index">01</span>
+                <h3 class="pillar-card__title">Creative Soul</h3>
+                <p class="pillar-card__desc">Blending artistic expression from dance and drawing into thoughtful digital craft.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="pillar-card__body">
+                <span class="pillar-card__index">02</span>
+                <h3 class="pillar-card__title">Tech Enthusiast</h3>
+                <p class="pillar-card__desc">Curious about how code, interfaces, and design systems shape modern experiences.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20V10M18 20V4M6 20v-4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="pillar-card__body">
+                <span class="pillar-card__index">03</span>
+                <h3 class="pillar-card__title">Constant Learner</h3>
+                <p class="pillar-card__desc">Dedicated to steady growth—mastering fundamentals today to build for tomorrow.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__header section__header--split reveal">
+          <div>
+            <p class="section__eyebrow">MY TOOLKIT</p>
+            <h2 class="section__title">Skills &amp; Exploration.</h2>
+          </div>
+
+          <div class="skills-filter" role="tablist" aria-label="Filter skills by category">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+            <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+            <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design</button>
+            <button class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools</button>
+            <button class="filter-btn" data-filter="exploring" role="tab" aria-selected="false">Exploring</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Programming -->
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M16.5 8.5A6 6 0 1 0 16.5 15.5" stroke-linecap="round" />
+                  <circle cx="12" cy="12" r="9" />
+                </svg>
+              </div>
+              <span class="skill-card__category">Programming</span>
+            </div>
+            <h3 class="skill-card__name">C</h3>
+            <p class="skill-card__note">Core logic, memory fundamentals &amp; structured problem solving.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M9 4h6a3 3 0 0 1 3 3v3H8a2 2 0 0 0-2 2v3H5a2 2 0 0 1-2-2V9a5 5 0 0 1 5-5z" />
+                  <path d="M15 20H9a3 3 0 0 1-3-3v-3h10a2 2 0 0 0 2-2V9h1a2 2 0 0 1 2 2v4a5 5 0 0 1-5 5z" />
+                </svg>
+              </div>
+              <span class="skill-card__category">Programming</span>
+            </div>
+            <h3 class="skill-card__name">Python</h3>
+            <p class="skill-card__note">Clean syntax, algorithmic thinking &amp; foundational scripting.</p>
+          </article>
+
+          <!-- Web Development -->
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M4 3l1.6 15.2L12 21l6.4-2.8L20 3H4z" stroke-linejoin="round" />
+                  <path d="M8.5 8h7l-.4 3.5H9.3l.3 3 2.4.8 2.4-.8.2-1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="skill-card__category">Web Development</span>
+            </div>
+            <h3 class="skill-card__name">HTML5</h3>
+            <p class="skill-card__note">Semantic structure, accessibility &amp; clean document architecture.</p>
+          </article>
+
+          <!-- Design -->
+          <article class="skill-card reveal" data-category="design">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M9 3h3v6H9a3 3 0 0 1 0-6zM12 3h3a3 3 0 0 1 0 6h-3V3zM9 9h3v6H9a3 3 0 0 1 0-6zM9 15h3v3a3 3 0 1 1-3-3z" />
+                  <circle cx="15" cy="12" r="3" />
+                </svg>
+              </div>
+              <span class="skill-card__category">Design</span>
+            </div>
+            <h3 class="skill-card__name">Figma</h3>
+            <p class="skill-card__note">Wireframing, visual hierarchy &amp; interface prototyping.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="design">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                  <path d="M3 9h18M9 9v11" />
+                </svg>
+              </div>
+              <span class="skill-card__category">Design</span>
+            </div>
+            <h3 class="skill-card__name">UI/UX Design</h3>
+            <p class="skill-card__note">User-centered layouts, clarity &amp; aesthetic precision.</p>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card reveal" data-category="tools">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="6" cy="6" r="2.5" />
+                  <circle cx="18" cy="8" r="2.5" />
+                  <circle cx="6" cy="18" r="2.5" />
+                  <path d="M6 8.5v7M8.5 6h5a4.5 4.5 0 0 1 4.5 4.5" />
+                </svg>
+              </div>
+              <span class="skill-card__category">Tools</span>
+            </div>
+            <h3 class="skill-card__name">Git</h3>
+            <p class="skill-card__note">Version control, branching &amp; clean commit workflows.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="tools">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M9 19c-4.5 1.4-4.5-2.3-6-2.8m12 5.3v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.3 5.4 2.6 5.4 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2v3.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="skill-card__category">Tools</span>
+            </div>
+            <h3 class="skill-card__name">GitHub</h3>
+            <p class="skill-card__note">Code hosting, collaboration &amp; open learning repositories.</p>
+          </article>
+
+          <!-- Currently Exploring -->
+          <article class="skill-card skill-card--exploring reveal" data-category="exploring">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M4 3l1.6 15.2L12 21l6.4-2.8L20 3H4z" stroke-linejoin="round" />
+                  <path d="M8 8h8l-.5 4H9l.4 3 2.6.8 2.6-.8.3-2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="skill-card__category skill-card__category--badge">Currently Exploring</span>
+            </div>
+            <h3 class="skill-card__name">CSS</h3>
+            <p class="skill-card__note">Modern layouts, Grid, Flexbox &amp; refined visual polish.</p>
+          </article>
+
+          <article class="skill-card skill-card--exploring reveal" data-category="exploring">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M10 10v5a2 2 0 0 1-2 2H7M17 10.5a2 2 0 0 0-3.5 1.3c0 1.7 3.5 1.3 3.5 3.2a2 2 0 0 1-3.6 1.2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="skill-card__category skill-card__category--badge">Currently Exploring</span>
+            </div>
+            <h3 class="skill-card__name">JavaScript</h3>
+            <p class="skill-card__note">DOM manipulation, interactivity &amp; dynamic web logic.</p>
+          </article>
+
+          <article class="skill-card skill-card--exploring reveal" data-category="exploring">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="2" y="5" width="14" height="10" rx="1.5" />
+                  <rect x="14" y="9" width="8" height="11" rx="1.5" />
+                </svg>
+              </div>
+              <span class="skill-card__category skill-card__category--badge">Currently Exploring</span>
+            </div>
+            <h3 class="skill-card__name">Responsive Web Design</h3>
+            <p class="skill-card__note">Fluid interfaces crafted for every screen and viewport.</p>
+          </article>
+
+          <article class="skill-card skill-card--exploring reveal" data-category="exploring">
+            <div class="skill-card__top">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="12" r="8" />
+                  <path d="M12 4v16M4 12h16" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="skill-card__category skill-card__category--badge">Currently Exploring</span>
+            </div>
+            <h3 class="skill-card__name">UI/UX Principles</h3>
+            <p class="skill-card__note">Usability heuristics, contrast, rhythm &amp; micro-interactions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BEYOND TECHNOLOGY -->
+    <section class="section section--alt" id="beyond">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">BEYOND THE SCREEN</p>
+          <h2 class="section__title">Creativity is part of who I am.</h2>
+        </div>
+
+        <div class="beyond-grid">
+          <article class="beyond-card reveal">
+            <div class="beyond-card__media">
+              <img
+                src="assets/images/dancing.svg"
+                alt="Monochrome artistic photography representing expressive dance"
+                class="beyond-card__img"
+              />
+              <span class="beyond-card__number" aria-hidden="true">01</span>
+            </div>
+            <div class="beyond-card__content">
+              <span class="beyond-card__tag">EXPRESSION &amp; RHYTHM</span>
+              <h3 class="beyond-card__title">DANCING</h3>
+              <p class="beyond-card__desc">
+                "Dancing is one of my favorite ways to express myself. It gives me energy, confidence, and a creative outlet."
+              </p>
+            </div>
+          </article>
+
+          <article class="beyond-card reveal">
+            <div class="beyond-card__media">
+              <img
+                src="assets/images/drawing.svg"
+                alt="Monochrome artistic photography of sketching and drawing tools"
+                class="beyond-card__img"
+              />
+              <span class="beyond-card__number" aria-hidden="true">02</span>
+            </div>
+            <div class="beyond-card__content">
+              <span class="beyond-card__tag">IMAGINATION &amp; FORM</span>
+              <h3 class="beyond-card__title">DRAWING</h3>
+              <p class="beyond-card__desc">
+                "Drawing allows me to explore imagination, experiment with ideas, and express creativity through visual art."
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">THINGS I'VE BUILT</p>
+          <h2 class="section__title">Learning by Creating.</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01 (Editable Card) -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-01.svg"
+                alt="Personal Portfolio Website screenshot"
+                class="project-card__img"
+              />
+              <span class="project-card__index">PROJECT 01</span>
+            </div>
+
+            <div class="project-card__body">
+              <h3 class="project-card__title">Personal Portfolio Website</h3>
+              <p class="project-card__desc">
+                A personal website showcasing my identity, skills, interests, and development journey.
+              </p>
+
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-card__actions">
+                <!-- Replace # with your actual GitHub repository URL -->
+                <a href="#" class="btn btn--outline project-placeholder-link" data-label="GitHub Repository (Project 01)">
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M9 19c-4.5 1.4-4.5-2.3-6-2.8m12 5.3v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.3 5.4 2.6 5.4 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2v3.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <!-- Replace # with your actual Live Demo URL -->
+                <a href="#" class="btn btn--primary btn--sm project-placeholder-link" data-label="Live Demo (Project 01)">
+                  <span>Live Demo</span>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M7 17L17 7M10 7h7v7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 (Editable Card) -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-02.svg"
+                alt="My Learning Project screenshot"
+                class="project-card__img"
+              />
+              <span class="project-card__index">PROJECT 02</span>
+            </div>
+
+            <div class="project-card__body">
+              <h3 class="project-card__title">My Learning Project</h3>
+              <p class="project-card__desc">
+                An experimental project created while learning programming and frontend development.
+              </p>
+
+              <!-- Editable technology tags: update these as your project evolves -->
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Editable Stack</li>
+              </ul>
+
+              <div class="project-card__actions">
+                <!-- Replace # with your actual GitHub repository URL -->
+                <a href="#" class="btn btn--outline project-placeholder-link" data-label="GitHub Repository (Project 02)">
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M9 19c-4.5 1.4-4.5-2.3-6-2.8m12 5.3v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.3 5.4 2.6 5.4 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2v3.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <!-- Replace # with your actual Live Demo URL -->
+                <a href="#" class="btn btn--primary btn--sm project-placeholder-link" data-label="Live Demo (Project 02)">
+                  <span>Live Demo</span>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M7 17L17 7M10 7h7v7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">MY ACADEMIC JOURNEY</p>
+          <h2 class="section__title">Education.</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item">
+            <div class="timeline__node" aria-hidden="true">
+              <span class="timeline__dot"></span>
+            </div>
+
+            <div class="timeline__card">
+              <div class="timeline__header">
+                <div>
+                  <span class="timeline__badge">FIRST YEAR</span>
+                  <h3 class="timeline__institution">AMAL JYOTHI COLLEGE OF ENGINEERING</h3>
+                </div>
+                <span class="timeline__location">Kerala, India.</span>
+              </div>
+
+              <div class="timeline__meta">
+                <div class="timeline__meta-item">
+                  <span class="timeline__meta-label">Degree</span>
+                  <span class="timeline__meta-value">Bachelor of Technology (B.Tech)</span>
+                </div>
+                <div class="timeline__meta-item">
+                  <span class="timeline__meta-label">Department</span>
+                  <span class="timeline__meta-value">Computer Science and Engineering</span>
+                </div>
+                <div class="timeline__meta-item">
+                  <span class="timeline__meta-label">Academic Status</span>
+                  <span class="timeline__meta-value">First Year</span>
+                </div>
+              </div>
+
+              <p class="timeline__desc">
+                "Beginning my journey in Computer Science and Engineering, building a foundation in programming, technology, and problem-solving."
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MY FUTURE GOALS -->
+    <section class="section" id="goals">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">THE JOURNEY IS JUST BEGINNING.</p>
+          <h2 class="section__title">Learning Roadmap.</h2>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-card reveal">
+            <div class="roadmap-card__header">
+              <span class="roadmap-card__step">PHASE 01</span>
+              <h3 class="roadmap-card__title">Currently Learning</h3>
+            </div>
+            <ul class="roadmap-list">
+              <li>Programming fundamentals.</li>
+              <li>HTML and web development.</li>
+              <li>C and Python.</li>
+              <li>UI/UX design.</li>
+            </ul>
+          </article>
+
+          <article class="roadmap-card reveal">
+            <div class="roadmap-card__header">
+              <span class="roadmap-card__step">PHASE 02</span>
+              <h3 class="roadmap-card__title">Next Goals</h3>
+            </div>
+            <ul class="roadmap-list">
+              <li>Master CSS and JavaScript.</li>
+              <li>Build responsive websites.</li>
+              <li>Improve UI/UX skills.</li>
+              <li>Develop real-world projects.</li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="vision-banner reveal" aria-label="Future Vision">
+          <span class="vision-banner__label">FUTURE VISION</span>
+          <blockquote class="vision-banner__quote">
+            "To become a developer who combines creativity and technology to build beautiful and meaningful digital experiences."
+          </blockquote>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">GET IN TOUCH</p>
+          <h2 class="section__title">Let's Connect.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact__info reveal">
+            <p class="contact__lead">
+              I'm always open to connecting with fellow learners, developers, and creative minds. Whether you want to discuss technology, design, or collaborate on a learning project, feel free to reach out.
+            </p>
+
+            <div class="contact__details">
+              <div class="contact__detail-item">
+                <span class="contact__detail-label">Location</span>
+                <span class="contact__detail-value">Kottayam, Kerala, India</span>
+              </div>
+              <div class="contact__detail-item">
+                <span class="contact__detail-label">College</span>
+                <span class="contact__detail-value">Amal Jyothi College of Engineering</span>
+              </div>
+            </div>
+
+            <div class="contact__socials" aria-label="Social links">
+              <!-- Replace # with your actual profile URLs -->
+              <a href="#" class="social-pill project-placeholder-link" data-label="GitHub Profile">GitHub</a>
+              <a href="#" class="social-pill project-placeholder-link" data-label="LinkedIn Profile">LinkedIn</a>
+              <a href="#" class="social-pill project-placeholder-link" data-label="Email Address">Email</a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName" class="form-label">Name</label>
+              <input type="text" id="contactName" name="name" class="form-input" placeholder="Your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail" class="form-label">Email</label>
+              <input type="email" id="contactEmail" name="email" class="form-input" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage" class="form-label">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" class="form-input form-textarea" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Send Message</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <span class="footer__name">DEVATHEERTHA ANOOP</span>
+        <span class="footer__copy">&copy; 2026 &mdash; Crafted with HTML5, CSS3 &amp; Vanilla JS.</span>
+      </div>
+      <a href="#hero" class="footer__top" aria-label="Back to top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Placeholder Links -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
